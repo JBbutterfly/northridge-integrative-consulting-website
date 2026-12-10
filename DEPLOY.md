@@ -36,5 +36,4 @@ domain differs.
 
 - Confirm the domain in `robots.txt` / `sitemap.xml` is correct.
 - Fill in the TODOs in `privacy.html` (effective date, legal jurisdiction).
-- Add `assets/jeff.jpg` (see the comment in `index.html`'s founder section for
-  the exact markup change) once a real portrait is available.
+- ~~Add `assets/jeff.jpg`~~ (done Dec 2026)
