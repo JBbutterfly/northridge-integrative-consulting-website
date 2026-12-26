@@ -1,7 +1,24 @@
 # AI visibility audit: northridgeintegrative.solutions
 
 Audited December 26, 2026. Scope: live site, this repo, public DNS, and web search spot checks.
-Status: findings only. No site files have been changed.
+Status: findings below describe the site as audited. First-round fixes are on the branch `claude/ai-visibility-audit` and are not live.
+
+## Update: what the branch changes
+
+| Finding | Status on the branch |
+|---|---|
+| 1. Dead domain | Fixed. `.solutions` is the current address. A move to `.com` is planned for next year |
+| 2. Missing offers | Fixed. Small business focus, training formats, custom builds, knowledge management |
+| 4. Privacy page | Corrected. Three `[JEFF: ...]` placeholders remain |
+| 5. Structured data | Added: business, founder, website, four services |
+| 6. Page tags | Fixed, with a new social sharing image |
+| 7. Internal files | Blocked with `staticwebapp.config.json`, tested in the Azure emulator |
+| 8. Entity details | Legal name added to the footer and structured data. Phone removed at the owner's request, email is primary. No profiles exist yet |
+| 9. Questions | Seven added. No `FAQPage` markup, since Google no longer shows it |
+| 12, 13. Source note, em dashes | Removed |
+| 3, 10, 11, 14 | Open: accounts, separate service pages, `www`, `llms.txt` |
+
+**When the domain changes:** update the canonical, Open Graph, JSON-LD, robots.txt, and sitemap addresses together, then permanently redirect every old `.solutions` address to its `.com` match. Keep the old domain registered.
 
 ## The short version
 
@@ -99,13 +116,13 @@ Two things to take from this. The name is crowded, so always use the full name. 
 ### 4. Privacy page problems
 
 - Three public TODO notes: effective date, hosting provider and log retention, and legal entity or jurisdiction.
-- It says "Book a consultation" opens your email or phone app and that no information is processed elsewhere. That link actually opens a Microsoft Form, so submissions go to Microsoft Forms.
+- It says "Book a consultation" opens your email app. That was true on the privacy and 404 pages, but the same button on the home page opens a Microsoft Form, so those submissions go to Microsoft Forms.
 - **Fix:** correct the form statement and replace the TODOs with your facts. Consider a legal read, since this is a policy.
 
 ### 5. No structured data
 
 - No JSON-LD on any page.
-- **Fix:** one connected block on the home page: `ProfessionalService` (a type of LocalBusiness), `Person` for you as founder, and a `Service` for each offer shown on the page. Only mark up facts that are visible and true.
+- **Fix:** one connected block on the home page: `LocalBusiness` (schema.org has deprecated the general `ProfessionalService` type), `Person` for you as founder, and a `Service` for each offer shown on the page. Only mark up facts that are visible and true.
 - **Honest limit:** Google says structured data is not required for its AI features and there is no special markup for them. The case for it is clear facts and normal search, not a promised AI boost.
 
 ### 6. Page basics
