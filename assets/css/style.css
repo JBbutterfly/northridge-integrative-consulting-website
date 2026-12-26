@@ -186,6 +186,10 @@ ul{margin:0;padding:0;list-style:none}
 .why-item h3{font:600 25px/1.24 var(--font-display);color:var(--cream-200)}
 .why-item p{margin-top:10px;font-size:16px;line-height:1.65;color:var(--forest-100);max-width:44ch}
 
+.belief{border-left:3px solid var(--gold-600);padding-left:22px}
+.belief h3{font:600 25px/1.24 var(--font-display);color:var(--cream-200)}
+.belief p{margin-top:10px;font-size:16px;line-height:1.65;color:var(--forest-100);max-width:48ch}
+
 /* ---------- cta ---------- */
 .cta{background:var(--cream-300);border-top:1px solid var(--ink-200);padding:96px 0}
 .cta-inner{max-width:760px;margin:0 auto;text-align:center}
