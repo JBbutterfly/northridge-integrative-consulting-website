@@ -26,10 +26,10 @@ installed first.
 
 ## Custom domain
 
-Whichever host you use, add the custom domain (e.g. `northridgeintegrative.com`)
+Whichever host you use, add the custom domain (currently `northridgeintegrative.solutions`)
 in that host's dashboard and follow its DNS instructions (typically a CNAME or
 ALIAS/ANAME record). `robots.txt` and `sitemap.xml` in this folder currently
-reference `https://www.northridgeintegrative.com/` — update those if the final
+reference `https://northridgeintegrative.solutions/` — update those if the final
 domain differs.
 
 ## Before going live
